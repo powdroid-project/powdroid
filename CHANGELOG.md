@@ -1,8 +1,8 @@
 # Changelog
 
-## 3.0.0a1 (alpha)
+## 3.0.0
 
-PowDroid 3 is a rewrite. It needs no Go runtime, battery-historian or `adb bugreport`: it reads the battery statistics directly and adds a Perfetto measurement. This first alpha is meant for testing on as many phones as possible: please report problems with the debug log (see the README).
+PowDroid 3 is a rewrite. It needs no Go runtime, battery-historian or `adb bugreport`: it reads the battery statistics directly and adds a Perfetto measurement. Please report problems with the debug log (see the README).
 
 ### Measurement
 - The battery statistics are read with `dumpsys batterystats -c --history` (seconds instead of minutes) and parsed in Python, including the Android 14+ records written out of order and the Android 15+ tags written in full.

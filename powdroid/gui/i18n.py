@@ -1,4 +1,4 @@
-"""Minimal translation helper backed by gui/languages/<code>.json."""
+"""Texts of the GUI, from gui/languages/<code>.json (in English when a text is not translated)."""
 
 import json
 from pathlib import Path

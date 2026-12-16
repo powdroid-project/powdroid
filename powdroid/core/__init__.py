@@ -1,6 +1,6 @@
 """PowDroid core: device access, battery history parsing and report generation."""
 
-__version__ = "3.0.0a1"
+__version__ = "3.0.0"
 
 
 class PowDroidError(RuntimeError):

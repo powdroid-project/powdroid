@@ -1,4 +1,4 @@
-"""PowDroid GUI: a single window with Home → Record → Report pages."""
+"""PowDroid GUI: one window with the home, recording and report pages."""
 
 import logging
 import os

@@ -182,6 +182,12 @@ def collect_pending(serial=None, verbose=False, show_traceback=False):
                 log("Please connect this phone.")
                 wait(True, data["device"]["serial"], verbose)
             result = with_spinner("Reading battery statistics...", pending.collect, data)
+        except session.NoDataError as e:
+            # Collected but without usable data: nothing left to collect, so it is not kept
+            pending.clear(data["device"]["serial"])
+            _report_error(e, show_traceback)
+            code = 1
+            continue
         except (PowDroidError, OSError) as e:
             _report_error(e, show_traceback)
             code = 1

@@ -13,7 +13,7 @@ requires-python = ">=3.11"
 authors = [{ name = "Olivier Le Goaër" }, { name = "Adel Noureddine" }]
 keywords = ["android", "energy", "battery", "profiler", "perfetto", "green software"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 5 - Production/Stable",
     "Environment :: Console",
     "Environment :: X11 Applications :: Qt",
     "Intended Audience :: Developers",

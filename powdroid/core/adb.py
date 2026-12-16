@@ -1,4 +1,4 @@
-"""Thin wrapper around the adb command-line tool."""
+"""Runs the adb commands PowDroid needs, and finds the adb program on the computer."""
 
 import logging
 import os

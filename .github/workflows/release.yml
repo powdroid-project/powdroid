@@ -1,6 +1,6 @@
 name: Release
 
-# Pushing a tag such as v3.0.0a1 builds the Python package and the applications, and
+# Pushing a tag such as v3.0.0 builds the Python package and the applications, and
 # attaches them to a draft GitHub release, to review and publish by hand.
 on:
   push:

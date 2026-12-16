@@ -1,4 +1,4 @@
-"""Record page: unplug → record → replug → collect, as an explicit state machine.
+"""Record page: wait for the phone to be unplugged, record, wait for it to be plugged back in, then collect.
 
 Over Wi-Fi, the phone stays connected: "unplugged" means running on battery (polled with
 `dumpsys battery` while waiting for it, never while recording), and the data is collected
