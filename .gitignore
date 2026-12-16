@@ -1,6 +1,11 @@
-# Exclude Python cache files
 __pycache__/
 dump
+logs
 .vscode
 .DS_Store
-tmp
+build/
+dist/
+*.egg-info/
+PowDroid_*.csv
+PowDroid_*.json
+PowDroid_*.html
